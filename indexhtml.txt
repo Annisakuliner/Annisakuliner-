@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Annisa Kuliner</title>
+  <script src="https://sdk.minepi.com/pi-sdk.js"></script>
+</head>
+<body>
+  <h1>Annisa Kuliner - Ready</h1>
+  <script>
+    Pi.init({ clientId: "gnvzoypojeclw304ptkomzvh0rqn" })
+  </script>
+</body>
+</inndex. html
